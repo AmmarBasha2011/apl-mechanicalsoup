@@ -1,20 +1,20 @@
 {
-  "name": "mechanicalsoup",
-  "package": "MechanicalSoup",
-  "version": "1.0.0",
-  "title": "مكتبة mechanicalsoup — مكتبة mechanicalsoup للغة APL للغة APL",
-  "description": "مكتبة mechanicalsoup للغة APL. كلمات عربية للغة APL تلف حزمة mechanicalsoup.",
-  "entry": "mechanicalsoup_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "MechanicalSoup"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mechanicalsoup"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mechanicalsoup"
+ "name": "mechanicalsoup",
+ "package": "MechanicalSoup",
+ "version": "1.0.0",
+ "title": "مكتبة mechanicalsoup للغة APL",
+ "description": "مكتبة mechanicalsoup للغة APL. كلمات عربية للغة APL تلف حزمة mechanicalsoup.",
+ "entry": "mechanicalsoup_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "MechanicalSoup"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mechanicalsoup"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mechanicalsoup"
 }
